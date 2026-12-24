@@ -1,0 +1,12 @@
+SmartScanner Core, Newlogic / ID PASS:
+https://github.com/newlogic/smartscanner-core
+OCR-B model copied from assets/tessdata/ocrb_int.traineddata.
+Repository LICENSE: Apache License 2.0, included beside this notice.
+Model SHA-256 8c2c04fb6f29daf307f9694eaddbc0fa241b60f14ce03bb4ab8a0cbaf994dabc.
+No SmartScanner Android UI or application code copied. Check model-specific upstream provenance before production redistribution.
+
+Tesseract4Android 4.9.0: https://github.com/adaptech-cz/Tesseract4Android
+ZXing core 3.5.3: https://github.com/zxing/zxing
+ML Kit: https://developers.google.com/ml-kit
+CameraX: https://developer.android.com/media/camera/camerax
+Dependencies are resolved by Gradle from the upstream repositories.
